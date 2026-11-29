@@ -1,36 +1,38 @@
 ==============================================================
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
-Uygulama (apps)       : 7385
-Enstantane (snapshots): 333456
-Siralama (rankings)   : 259734
+Uygulama (apps)       : 7426
+Enstantane (snapshots): 336451
+Siralama (rankings)   : 265083
 Takip edilen kelime   : 194 (keywords.txt: 194)
-Siralama gun araligi  : 2026-09-04 .. 2026-11-28  (79 gun)
-Enstantane gun arligi : 2026-09-04 .. 2026-11-28  (76 gun)
-DB boyutu             : 168.3 MB
-Olu kayit (atlanan)   : 62
+Siralama gun araligi  : 2026-09-04 .. 2026-11-29  (80 gun)
+Enstantane gun arligi : 2026-09-04 .. 2026-11-29  (77 gun)
+DB boyutu             : 170.4 MB
+Olu kayit (atlanan)   : 66
+    2026-11-29  com.binaryscript.gamescreenrecorderpro  (Oyun Ekran Kaydedici Pro)
+    2026-11-29  com.binaryscript.offlinecashbook  (Çevrimdışı Kasa Defteri)
+    2026-11-29  com.emre.camiharita  (CamiHarita)
+    2026-11-29  com.perfinote.app  (PerFiNote: Borsa Portföy Takip)
+    2026-11-29  com.simpletasbih  (Misbah: Namaz & Kuran)
     2026-11-28  com.basic.kfdt.app  (Basic Loan Calc)
     2026-11-28  com.binaryscript.simpleinvoiceapp  (Simple Invoice - Fatura)
     2026-11-28  com.dumanemre.zikirmatik  (Zikirmatik)
     2026-11-28  com.etermax.similar  (Word Match: Zeka Taşları)
     2026-11-28  com.kisiselbutce.app  (Gelir Gider Takibi & Bütçe)
-    2026-11-27  com.PayPulse  (PayPulse: Ödeme & Fatura Takip)
-    2026-11-27  com.easyloan.calc.deppt  (Kolay Kredi Hesaplayıcı)
-    2026-11-27  com.etgsv.loan.cacu  (Loan Calculation Plus)
-    2026-11-27  com.fxapps.currencyconverter.live  (Currency Converter & Rates)
-    2026-11-27  com.lembreteagua.rwbd  (Su Hatırlatıcı – HydroFlow)
-    ... +52 tane daha
+    ... +56 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
+  2026-11-29    5349 satir  194 kelime
   2026-11-28    5376 satir  194 kelime
   2026-11-27    5412 satir  194 kelime
   2026-11-26    5534 satir  194 kelime
   2026-11-24    5489 satir  194 kelime
   2026-11-23    5608 satir  194 kelime
   2026-11-22    5504 satir  194 kelime
-  2026-11-21    5534 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-11-29 00:41:36  bitti   kelime 194/0 hata  uygulama 2995/5 hata
+      -> bitis 2026-11-29 03:12:05  [mod=live lang=tr country=tr]
   2026-11-28 21:12:15  bitti   kelime 194/0 hata  uygulama 1328/4 hata
       -> bitis 2026-11-28 22:08:02  [mod=live lang=tr country=tr]
   2026-11-28 18:25:22  bitti   kelime 194/0 hata  uygulama 2996/4 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-11-28 04:55:43  [mod=live lang=tr country=tr]
   2026-11-27 22:26:15  bitti   kelime 194/0 hata  uygulama 1242/7 hata
       -> bitis 2026-11-27 23:18:09  [mod=live lang=tr country=tr]
-  2026-11-27 19:31:14  bitti   kelime 194/0 hata  uygulama 2986/14 hata
-      -> bitis 2026-11-27 21:39:24  [mod=live lang=tr country=tr]

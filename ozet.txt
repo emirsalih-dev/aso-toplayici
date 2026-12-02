@@ -2,12 +2,12 @@
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
 Uygulama (apps)       : 7622
-Enstantane (snapshots): 355794
+Enstantane (snapshots): 358794
 Siralama (rankings)   : 280889
 Takip edilen kelime   : 194 (keywords.txt: 194)
 Siralama gun araligi  : 2026-09-04 .. 2026-12-02  (83 gun)
 Enstantane gun arligi : 2026-09-04 .. 2026-12-02  (80 gun)
-DB boyutu             : 179.5 MB
+DB boyutu             : 180.3 MB
 Olu kayit (atlanan)   : 72
     2026-12-02  com.mbkstudios.ramazan2026  (Namaz Vakti - Ezan Saatleri)
     2026-12-02  com.yudistudios.moneymanagerpro  (Bütçe Takip & Para Yönetimi 2)
@@ -31,6 +31,8 @@ Gun basina siralama satiri (son 7 gun):
   2026-11-26    5534 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-02 10:54:52  bitti   kelime 194/0 hata  uygulama 3000/0 hata
+      -> bitis 2026-12-02 13:01:23  [mod=live lang=tr country=tr]
   2026-12-02 05:04:49  bitti   kelime 194/0 hata  uygulama 2996/4 hata
       -> bitis 2026-12-02 07:38:52  [mod=live lang=tr country=tr]
   2026-12-01 07:39:35  bitti   kelime 194/0 hata  uygulama 2995/5 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-01 04:35:26  [mod=live lang=tr country=tr]
   2026-11-30 21:59:02  bitti   kelime 194/0 hata  uygulama 2998/2 hata
       -> bitis 2026-12-01 00:05:43  [mod=live lang=tr country=tr]
-  2026-11-30 00:41:36  bitti   kelime 194/0 hata  uygulama 2998/2 hata
-      -> bitis 2026-11-30 02:57:14  [mod=live lang=tr country=tr]

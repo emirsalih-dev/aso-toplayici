@@ -1,36 +1,38 @@
 ==============================================================
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
-Uygulama (apps)       : 7706
-Enstantane (snapshots): 367978
-Siralama (rankings)   : 286269
+Uygulama (apps)       : 7749
+Enstantane (snapshots): 370974
+Siralama (rankings)   : 291628
 Takip edilen kelime   : 194 (keywords.txt: 194)
-Siralama gun araligi  : 2026-09-04 .. 2026-12-03  (84 gun)
-Enstantane gun arligi : 2026-09-04 .. 2026-12-03  (81 gun)
-DB boyutu             : 184.2 MB
-Olu kayit (atlanan)   : 73
+Siralama gun araligi  : 2026-09-04 .. 2026-12-04  (85 gun)
+Enstantane gun arligi : 2026-09-04 .. 2026-12-04  (82 gun)
+DB boyutu             : 186.4 MB
+Olu kayit (atlanan)   : 74
+    2026-12-04  com.domobile.applockwatcher  (AppLock)
+    2026-12-04  com.goldratetoday.app  (Gold Rate Today)
+    2026-12-04  com.one.ielts_prep_app  (IELTS Practice & Prep OneIELTS)
+    2026-12-04  com.software41.tesbihat  (Tesbih ve Zikirler)
     2026-12-03  com.supercellapps.zikrcounter  (Zikr Counter: Dhikr Tasbih App)
     2026-12-03  kredihesaplama.finance.app  (Kredi Hesaplama: Taksit, Faiz)
     2026-12-02  com.mbkstudios.ramazan2026  (Namaz Vakti - Ezan Saatleri)
     2026-12-02  com.yudistudios.moneymanagerpro  (Bütçe Takip & Para Yönetimi 2)
     2026-12-02  oops.tallycounter  (Tally Counter: Click Counter)
     2026-12-02  sv.video.gallery  (Photo Gallery - Video & Album)
-    2026-12-01  com.aboneliklerim.app  (Aboneliklerim)
-    2026-12-01  com.adanaodm.sts  (Sınav Takip Sistemi)
-    2026-12-01  com.gonext.gpsphotolocation  (GPS Harita Kamera Uygulaması)
-    2026-12-01  com.neogennium.MinimaTraffic  (MinimaTraffic Traffic Counter)
-    ... +63 tane daha
+    ... +64 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
+  2026-12-04    5359 satir  194 kelime
   2026-12-03    5380 satir  194 kelime
   2026-12-02    5334 satir  194 kelime
   2026-12-01    5237 satir  194 kelime
   2026-11-30    5235 satir  194 kelime
   2026-11-29    5349 satir  194 kelime
   2026-11-28    5376 satir  194 kelime
-  2026-11-27    5412 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-04 17:40:46  bitti   kelime 194/0 hata  uygulama 2996/4 hata
+      -> bitis 2026-12-04 19:59:57  [mod=live lang=tr country=tr]
   2026-12-03 19:30:54  bitti   kelime 194/0 hata  uygulama 1636/2 hata
       -> bitis 2026-12-03 20:38:27  [mod=live lang=tr country=tr]
   2026-12-03 15:33:24  bitti   kelime 194/0 hata  uygulama 2997/3 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-03 12:14:38  [mod=live lang=tr country=tr]
   2026-12-02 15:25:19  bitti   kelime 194/0 hata  uygulama 1553/1 hata
       -> bitis 2026-12-02 16:30:46  [mod=live lang=tr country=tr]
-  2026-12-02 10:54:52  bitti   kelime 194/0 hata  uygulama 3000/0 hata
-      -> bitis 2026-12-02 13:01:23  [mod=live lang=tr country=tr]

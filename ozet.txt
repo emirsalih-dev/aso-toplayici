@@ -2,13 +2,14 @@
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
 Uygulama (apps)       : 7959
-Enstantane (snapshots): 406272
+Enstantane (snapshots): 409270
 Siralama (rankings)   : 318326
 Takip edilen kelime   : 194 (keywords.txt: 194)
 Siralama gun araligi  : 2026-09-04 .. 2026-12-09  (90 gun)
 Enstantane gun arligi : 2026-09-04 .. 2026-12-09  (87 gun)
-DB boyutu             : 202.1 MB
-Olu kayit (atlanan)   : 81
+DB boyutu             : 202.9 MB
+Olu kayit (atlanan)   : 82
+    2026-12-09  com.ezanvaktipro  (NamazPRO - Ezan Vakitleri)
     2026-12-09  com.simyasolutions.ling.ar  (Kolay Arapça Öğrenme)
     2026-12-09  com.wisdomlogix.emi.calculator.gst.sip.age  (EMI Hesaplayıcı - GST, SIP)
     2026-12-09  com.zikirmatik.dua  (Zikirmatik Dua)
@@ -18,8 +19,7 @@ Olu kayit (atlanan)   : 81
     2026-12-08  com.sukun.zikirmatik  (Zikirmatik: Reklamsız Ücretsiz)
     2026-12-07  com.otocepte.musteri  (OtoCepte – Araç Sahipleri)
     2026-12-07  com.otocepte.usta  (OtoCepte Usta)
-    2026-12-05  com.ai.fish_identifier  (Fish Identifier: Fish Scanner)
-    ... +71 tane daha
+    ... +72 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
   2026-12-09    5287 satir  194 kelime
@@ -31,6 +31,8 @@ Gun basina siralama satiri (son 7 gun):
   2026-12-03    5380 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-09 03:40:25  bitti   kelime 194/0 hata  uygulama 2998/2 hata
+      -> bitis 2026-12-09 05:48:22  [mod=live lang=tr country=tr]
   2026-12-09 00:55:01  bitti   kelime 194/0 hata  uygulama 2996/4 hata
       -> bitis 2026-12-09 03:13:09  [mod=live lang=tr country=tr]
   2026-12-08 21:06:59  bitti   kelime 194/0 hata  uygulama 1829/2 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-08 08:45:32  [mod=live lang=tr country=tr]
   2026-12-08 02:47:16  bitti   kelime 194/0 hata  uygulama 2996/4 hata
       -> bitis 2026-12-08 05:02:14  [mod=live lang=tr country=tr]
-  2026-12-07 22:03:51  bitti   kelime 194/0 hata  uygulama 2999/1 hata
-      -> bitis 2026-12-08 00:11:28  [mod=live lang=tr country=tr]

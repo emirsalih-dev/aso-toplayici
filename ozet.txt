@@ -1,36 +1,38 @@
 ==============================================================
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
-Uygulama (apps)       : 8174
-Enstantane (snapshots): 441296
-Siralama (rankings)   : 339275
+Uygulama (apps)       : 8204
+Enstantane (snapshots): 444291
+Siralama (rankings)   : 344615
 Takip edilen kelime   : 194 (keywords.txt: 194)
-Siralama gun araligi  : 2026-09-04 .. 2026-12-13  (94 gun)
-Enstantane gun arligi : 2026-09-04 .. 2026-12-13  (91 gun)
-DB boyutu             : 216.5 MB
+Siralama gun araligi  : 2026-09-04 .. 2026-12-14  (95 gun)
+Enstantane gun arligi : 2026-09-04 .. 2026-12-14  (92 gun)
+DB boyutu             : 218.6 MB
 Olu kayit (atlanan)   : 85
+    2026-12-14  com.aracdefterim.arac_defterim  (-)
+    2026-12-14  com.eesydev.teklif90  (-)
+    2026-12-14  com.oknfc.nfc  (OKNFC)
+    2026-12-14  com.paraterminal.app  (Para Terminal: Döviz & Altın)
+    2026-12-14  com.sinavkitim.kpsscikmissorular  (KPSS ÇIKMIŞ SORULAR)
     2026-12-12  az.qalereya.gallery  (GalleryO: Foto Galeri & AI)
     2026-12-11  com.berkensoftware.market  (Market Listesi Online)
     2026-12-11  com.zikirhane.tesbih  (Zikirmatik: Dijital Tesbih)
     2026-12-11  net.faculti.app  (Fakülte)
     2026-12-10  bc.leg  (LearnEnglish Grammar)
-    2026-12-10  com.eta.akillifis  (ETA Akıllı Fiş Okuma)
-    2026-12-10  com.playitagain.idlefarmlife  (Idle Farming Simulator 3D)
-    2026-12-09  com.ezanvaktipro  (NamazPRO - Ezan Vakitleri)
-    2026-12-09  com.simyasolutions.ling.ar  (Kolay Arapça Öğrenme)
-    2026-12-09  com.wisdomlogix.emi.calculator.gst.sip.age  (EMI Hesaplayıcı - GST, SIP)
     ... +75 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
+  2026-12-14    5340 satir  194 kelime
   2026-12-13    5205 satir  194 kelime
   2026-12-12    5192 satir  194 kelime
   2026-12-11    5214 satir  194 kelime
   2026-12-10    5338 satir  194 kelime
   2026-12-09    5287 satir  194 kelime
   2026-12-08    5285 satir  194 kelime
-  2026-12-07    5369 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-14 00:20:39  bitti   kelime 194/0 hata  uygulama 2995/5 hata
+      -> bitis 2026-12-14 02:36:06  [mod=live lang=tr country=tr]
   2026-12-13 08:35:46  bitti   kelime 194/0 hata  uygulama 2089/0 hata
       -> bitis 2026-12-13 10:02:30  [mod=live lang=tr country=tr]
   2026-12-13 04:58:05  bitti   kelime 194/0 hata  uygulama 3000/0 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-13 03:18:31  [mod=live lang=tr country=tr]
   2026-12-12 10:02:27  bitti   kelime 194/0 hata  uygulama 2054/0 hata
       -> bitis 2026-12-12 11:34:11  [mod=live lang=tr country=tr]
-  2026-12-12 06:17:18  bitti   kelime 194/0 hata  uygulama 3000/0 hata
-      -> bitis 2026-12-12 08:31:52  [mod=live lang=tr country=tr]

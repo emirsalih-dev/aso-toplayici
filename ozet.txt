@@ -1,14 +1,16 @@
 ==============================================================
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
-Uygulama (apps)       : 8204
-Enstantane (snapshots): 449414
-Siralama (rankings)   : 344615
+Uygulama (apps)       : 8283
+Enstantane (snapshots): 452412
+Siralama (rankings)   : 349960
 Takip edilen kelime   : 194 (keywords.txt: 194)
-Siralama gun araligi  : 2026-09-04 .. 2026-12-14  (95 gun)
-Enstantane gun arligi : 2026-09-04 .. 2026-12-14  (92 gun)
-DB boyutu             : 219.9 MB
-Olu kayit (atlanan)   : 85
+Siralama gun araligi  : 2026-09-04 .. 2026-12-15  (96 gun)
+Enstantane gun arligi : 2026-09-04 .. 2026-12-15  (93 gun)
+DB boyutu             : 222.1 MB
+Olu kayit (atlanan)   : 86
+    2026-12-15  com.finansalhayatim.app  (Finansal Hayatım: Kayıt Takip)
+    2026-12-15  tej.flashcards.forstudying  (Flash Cards for Studying)
     2026-12-14  com.aracdefterim.arac_defterim  (-)
     2026-12-14  com.eesydev.teklif90  (-)
     2026-12-14  com.oknfc.nfc  (OKNFC)
@@ -17,20 +19,20 @@ Olu kayit (atlanan)   : 85
     2026-12-12  az.qalereya.gallery  (GalleryO: Foto Galeri & AI)
     2026-12-11  com.berkensoftware.market  (Market Listesi Online)
     2026-12-11  com.zikirhane.tesbih  (Zikirmatik: Dijital Tesbih)
-    2026-12-11  net.faculti.app  (Fakülte)
-    2026-12-10  bc.leg  (LearnEnglish Grammar)
-    ... +75 tane daha
+    ... +76 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
+  2026-12-15    5345 satir  194 kelime
   2026-12-14    5340 satir  194 kelime
   2026-12-13    5205 satir  194 kelime
   2026-12-12    5192 satir  194 kelime
   2026-12-11    5214 satir  194 kelime
   2026-12-10    5338 satir  194 kelime
   2026-12-09    5287 satir  194 kelime
-  2026-12-08    5285 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-15 04:23:06  bitti   kelime 194/0 hata  uygulama 2998/2 hata
+      -> bitis 2026-12-15 06:41:38  [mod=live lang=tr country=tr]
   2026-12-14 07:59:34  bitti   kelime 194/0 hata  uygulama 2124/1 hata
       -> bitis 2026-12-14 09:28:13  [mod=live lang=tr country=tr]
   2026-12-14 04:50:31  bitti   kelime 194/0 hata  uygulama 2999/1 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-14 02:36:06  [mod=live lang=tr country=tr]
   2026-12-13 08:35:46  bitti   kelime 194/0 hata  uygulama 2089/0 hata
       -> bitis 2026-12-13 10:02:30  [mod=live lang=tr country=tr]
-  2026-12-13 04:58:05  bitti   kelime 194/0 hata  uygulama 3000/0 hata
-      -> bitis 2026-12-13 07:04:34  [mod=live lang=tr country=tr]

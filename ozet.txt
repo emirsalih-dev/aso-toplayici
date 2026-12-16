@@ -8,18 +8,18 @@ Takip edilen kelime   : 194 (keywords.txt: 194)
 Siralama gun araligi  : 2026-09-04 .. 2026-12-16  (97 gun)
 Enstantane gun arligi : 2026-09-04 .. 2026-12-16  (94 gun)
 DB boyutu             : 227.1 MB
-Olu kayit (atlanan)   : 89
+Olu kayit (atlanan)   : 92
     2026-12-16  com.adelinsoftware.zikirmatik  (ZikirMatik)
+    2026-12-16  com.ozappstr.otokayit  (Otokayıt | Araç Bakım & Servis)
     2026-12-16  com.paranet.app  (ParaNet - Gelir Gider Takip)
+    2026-12-16  com.parkbook.automy  (AutoMy: Araç Masraf ve Bakım)
     2026-12-16  com.shield.antivirus.clean  (Shield Antivirus: Junk Cleaner)
     2026-12-16  com.water.loop.puzzle  (Water Loop Puzzle)
+    2026-12-16  com.yancep.yancep  (Yancep: Yatırım Fonu & Birikim)
     2026-12-16  tr.com.gise  (Gişe: Plaka Borç Sorgulama)
     2026-12-15  com.finansalhayatim.app  (Finansal Hayatım: Kayıt Takip)
     2026-12-15  tej.flashcards.forstudying  (Flash Cards for Studying)
-    2026-12-14  com.aracdefterim.arac_defterim  (-)
-    2026-12-14  com.eesydev.teklif90  (-)
-    2026-12-14  com.oknfc.nfc  (OKNFC)
-    ... +79 tane daha
+    ... +82 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
   2026-12-16    5461 satir  194 kelime
@@ -31,6 +31,8 @@ Gun basina siralama satiri (son 7 gun):
   2026-12-10    5338 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-16 22:54:14  bitti   kelime 194/0 hata  uygulama 0/3 hata
+      -> bitis 2026-12-16 22:54:22  [mod=live lang=tr country=tr]
   2026-12-16 20:02:08  bitti   kelime 194/0 hata  uygulama 0/3 hata
       -> bitis 2026-12-16 20:02:17  [mod=live lang=tr country=tr]
   2026-12-16 09:57:22  bitti   kelime 194/0 hata  uygulama 2281/3 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-16 09:51:49  [mod=live lang=tr country=tr]
   2026-12-16 05:12:36  bitti   kelime 194/0 hata  uygulama 2995/5 hata
       -> bitis 2026-12-16 07:29:17  [mod=live lang=tr country=tr]
-  2026-12-15 14:23:02  bitti   kelime 194/0 hata  uygulama 2196/3 hata
-      -> bitis 2026-12-15 15:54:50  [mod=live lang=tr country=tr]

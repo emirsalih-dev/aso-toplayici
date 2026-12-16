@@ -31,6 +31,8 @@ Gun basina siralama satiri (son 7 gun):
   2026-12-10    5338 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-16 20:02:08  bitti   kelime 194/0 hata  uygulama 0/3 hata
+      -> bitis 2026-12-16 20:02:17  [mod=live lang=tr country=tr]
   2026-12-16 09:57:22  bitti   kelime 194/0 hata  uygulama 2281/3 hata
       -> bitis 2026-12-16 11:35:00  [mod=live lang=tr country=tr]
   2026-12-16 07:43:44  bitti   kelime 194/0 hata  uygulama 2997/3 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-16 07:29:17  [mod=live lang=tr country=tr]
   2026-12-15 14:23:02  bitti   kelime 194/0 hata  uygulama 2196/3 hata
       -> bitis 2026-12-15 15:54:50  [mod=live lang=tr country=tr]
-  2026-12-15 10:35:10  bitti   kelime 194/0 hata  uygulama 3000/0 hata
-      -> bitis 2026-12-15 12:41:13  [mod=live lang=tr country=tr]

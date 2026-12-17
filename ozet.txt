@@ -8,18 +8,18 @@ Takip edilen kelime   : 194 (keywords.txt: 194)
 Siralama gun araligi  : 2026-09-04 .. 2026-12-17  (98 gun)
 Enstantane gun arligi : 2026-09-04 .. 2026-12-17  (95 gun)
 DB boyutu             : 230.8 MB
-Olu kayit (atlanan)   : 91
+Olu kayit (atlanan)   : 94
+    2026-12-17  com.alarm.clock.smart.alarmy  (Alarmy: Smart Alarm Clock)
     2026-12-17  com.argedan.ornekbelediye  (Örnek Belediye)
     2026-12-17  com.basiq360.mestieregroup  (Mestiere)
+    2026-12-17  com.bean.edu.toeic.words.basic  (Business Word Master)
+    2026-12-17  com.bos4apps.ilk6yil  (İlk6Yıl)
     2026-12-17  com.essdok.hatimHesap  (Hatim Hesaplama)
     2026-12-17  org.okutan.zikirmatik  (Akıllı Zikirmatik)
     2026-12-16  com.adelinsoftware.zikirmatik  (ZikirMatik)
     2026-12-16  com.ozappstr.otokayit  (Otokayıt | Araç Bakım & Servis)
     2026-12-16  com.paranet.app  (ParaNet - Gelir Gider Takip)
-    2026-12-16  com.parkbook.automy  (AutoMy: Araç Masraf ve Bakım)
-    2026-12-16  com.shield.antivirus.clean  (Shield Antivirus: Junk Cleaner)
-    2026-12-16  com.water.loop.puzzle  (Water Loop Puzzle)
-    ... +81 tane daha
+    ... +84 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
   2026-12-17    5466 satir  194 kelime
@@ -31,6 +31,8 @@ Gun basina siralama satiri (son 7 gun):
   2026-12-11    5214 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-17 21:58:43  bitti   kelime 194/0 hata  uygulama 0/4 hata
+      -> bitis 2026-12-17 21:58:56  [mod=live lang=tr country=tr]
   2026-12-17 19:29:15  bitti   kelime 194/0 hata  uygulama 2319/4 hata
       -> bitis 2026-12-17 21:06:36  [mod=live lang=tr country=tr]
   2026-12-17 15:51:40  bitti   kelime 194/0 hata  uygulama 2997/3 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-17 03:31:49  [mod=live lang=tr country=tr]
   2026-12-16 22:54:14  bitti   kelime 194/0 hata  uygulama 0/3 hata
       -> bitis 2026-12-16 22:54:22  [mod=live lang=tr country=tr]
-  2026-12-16 20:02:08  bitti   kelime 194/0 hata  uygulama 0/3 hata
-      -> bitis 2026-12-16 20:02:17  [mod=live lang=tr country=tr]

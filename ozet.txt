@@ -2,12 +2,12 @@
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
 Uygulama (apps)       : 8466
-Enstantane (snapshots): 480191
+Enstantane (snapshots): 482562
 Siralama (rankings)   : 366271
 Takip edilen kelime   : 194 (keywords.txt: 194)
 Siralama gun araligi  : 2026-09-04 .. 2026-12-18  (99 gun)
 Enstantane gun arligi : 2026-09-04 .. 2026-12-18  (96 gun)
-DB boyutu             : 233.8 MB
+DB boyutu             : 234.5 MB
 Olu kayit (atlanan)   : 95
     2026-12-18  com.tenline.birikimtakip  (Birikim Takip - Altın & Varlık)
     2026-12-17  com.alarm.clock.smart.alarmy  (Alarmy: Smart Alarm Clock)
@@ -31,6 +31,8 @@ Gun basina siralama satiri (son 7 gun):
   2026-12-12    5192 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-18 21:49:46  bitti   kelime 194/0 hata  uygulama 2371/2 hata
+      -> bitis 2026-12-18 23:41:37  [mod=live lang=tr country=tr]
   2026-12-18 19:12:03  bitti   kelime 194/0 hata  uygulama 2999/1 hata
       -> bitis 2026-12-18 21:29:43  [mod=live lang=tr country=tr]
   2026-12-18 15:30:55  bitti   kelime 194/0 hata  uygulama 2999/1 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-17 21:58:56  [mod=live lang=tr country=tr]
   2026-12-17 19:29:15  bitti   kelime 194/0 hata  uygulama 2319/4 hata
       -> bitis 2026-12-17 21:06:36  [mod=live lang=tr country=tr]
-  2026-12-17 15:51:40  bitti   kelime 194/0 hata  uygulama 2997/3 hata
-      -> bitis 2026-12-17 18:07:12  [mod=live lang=tr country=tr]

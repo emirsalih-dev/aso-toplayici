@@ -1,36 +1,38 @@
 ==============================================================
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
-Uygulama (apps)       : 8500
-Enstantane (snapshots): 490963
-Siralama (rankings)   : 371584
+Uygulama (apps)       : 8521
+Enstantane (snapshots): 493959
+Siralama (rankings)   : 376997
 Takip edilen kelime   : 194 (keywords.txt: 194)
-Siralama gun araligi  : 2026-09-04 .. 2026-12-19  (100 gun)
-Enstantane gun arligi : 2026-09-04 .. 2026-12-19  (97 gun)
-DB boyutu             : 238.1 MB
-Olu kayit (atlanan)   : 97
+Siralama gun araligi  : 2026-09-04 .. 2026-12-20  (101 gun)
+Enstantane gun arligi : 2026-09-04 .. 2026-12-20  (98 gun)
+DB boyutu             : 240.1 MB
+Olu kayit (atlanan)   : 98
+    2026-12-20  com.axa.axasagligim.tr  (AXAFit)
+    2026-12-20  com.b2bstore.androidsourcecode.lastikburadab2b  (Lastik Burada B4B)
+    2026-12-20  com.calculatorlock.calculatorvault.photovault  (Calculator Lock - Hide Photos)
+    2026-12-20  com.watertracker.app  (Su Takibi ve Su Hatırlatıcısı)
     2026-12-19  app.sentryrf  (Casus Dedektörü: AirTag Bul)
-    2026-12-19  com.milinix.englishgrammartest  (English Grammar: Learn & Test)
     2026-12-19  com.namazvakitleri.kurankible  (Namaz Vakitleri PRO;KuranKıble)
     2026-12-19  com.ofisx.veresiye  (İşim Var: Servis ve Sipariş)
     2026-12-19  com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter  (Rainbow Six Mobile)
     2026-12-19  io.kodular.abdullau070.MisbahaLite  (Misbaha Lite)
     2026-12-18  com.tenline.birikimtakip  (Birikim Takip - Altın & Varlık)
-    2026-12-17  com.alarm.clock.smart.alarmy  (Alarmy: Smart Alarm Clock)
-    2026-12-17  com.argedan.ornekbelediye  (Örnek Belediye)
-    2026-12-17  com.basiq360.mestieregroup  (Mestiere)
-    ... +87 tane daha
+    ... +88 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
+  2026-12-20    5413 satir  194 kelime
   2026-12-19    5313 satir  194 kelime
   2026-12-18    5384 satir  194 kelime
   2026-12-17    5466 satir  194 kelime
   2026-12-16    5461 satir  194 kelime
   2026-12-15    5345 satir  194 kelime
   2026-12-14    5340 satir  194 kelime
-  2026-12-13    5205 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-20 14:58:52  bitti   kelime 194/0 hata  uygulama 2996/4 hata
+      -> bitis 2026-12-20 17:23:32  [mod=live lang=tr country=tr]
   2026-12-19 21:20:28  bitti   kelime 194/0 hata  uygulama 2410/2 hata
       -> bitis 2026-12-19 23:02:46  [mod=live lang=tr country=tr]
   2026-12-19 18:27:16  bitti   kelime 194/0 hata  uygulama 2997/3 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-19 17:07:45  [mod=live lang=tr country=tr]
   2026-12-18 21:49:46  bitti   kelime 194/0 hata  uygulama 2371/2 hata
       -> bitis 2026-12-18 23:41:37  [mod=live lang=tr country=tr]
-  2026-12-18 19:12:03  bitti   kelime 194/0 hata  uygulama 2999/1 hata
-      -> bitis 2026-12-18 21:29:43  [mod=live lang=tr country=tr]

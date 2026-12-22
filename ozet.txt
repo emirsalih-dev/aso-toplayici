@@ -1,14 +1,16 @@
 ==============================================================
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
-Uygulama (apps)       : 8574
-Enstantane (snapshots): 505384
-Siralama (rankings)   : 382358
+Uygulama (apps)       : 8595
+Enstantane (snapshots): 508379
+Siralama (rankings)   : 387717
 Takip edilen kelime   : 194 (keywords.txt: 194)
-Siralama gun araligi  : 2026-09-04 .. 2026-12-21  (102 gun)
-Enstantane gun arligi : 2026-09-04 .. 2026-12-21  (99 gun)
-DB boyutu             : 244.3 MB
+Siralama gun araligi  : 2026-09-04 .. 2026-12-22  (103 gun)
+Enstantane gun arligi : 2026-09-04 .. 2026-12-22  (100 gun)
+DB boyutu             : 246.4 MB
 Olu kayit (atlanan)   : 98
+    2026-12-22  com.fc.tangle.rope.knot.solve  (Rope Unravel!)
+    2026-12-22  com.harcakazan.demo  (Harca Kazan)
     2026-12-20  com.axa.axasagligim.tr  (AXAFit)
     2026-12-20  com.b2bstore.androidsourcecode.lastikburadab2b  (Lastik Burada B4B)
     2026-12-20  com.calculatorlock.calculatorvault.photovault  (Calculator Lock - Hide Photos)
@@ -17,20 +19,20 @@ Olu kayit (atlanan)   : 98
     2026-12-19  com.namazvakitleri.kurankible  (Namaz Vakitleri PRO;KuranKıble)
     2026-12-19  com.ofisx.veresiye  (İşim Var: Servis ve Sipariş)
     2026-12-19  com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter  (Rainbow Six Mobile)
-    2026-12-19  io.kodular.abdullau070.MisbahaLite  (Misbaha Lite)
-    2026-12-18  com.tenline.birikimtakip  (Birikim Takip - Altın & Varlık)
     ... +88 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
+  2026-12-22    5359 satir  194 kelime
   2026-12-21    5361 satir  194 kelime
   2026-12-20    5413 satir  194 kelime
   2026-12-19    5313 satir  194 kelime
   2026-12-18    5384 satir  194 kelime
   2026-12-17    5466 satir  194 kelime
   2026-12-16    5461 satir  194 kelime
-  2026-12-15    5345 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-22 01:01:58  bitti   kelime 194/0 hata  uygulama 2995/5 hata
+      -> bitis 2026-12-22 03:17:10  [mod=live lang=tr country=tr]
   2026-12-21 22:46:57  bitti   kelime 194/0 hata  uygulama 2999/1 hata
       -> bitis 2026-12-22 00:57:30  [mod=live lang=tr country=tr]
   2026-12-21 17:56:16  bitti   kelime 194/0 hata  uygulama 2999/1 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-20 22:58:57  [mod=live lang=tr country=tr]
   2026-12-20 18:40:15  bitti   kelime 194/0 hata  uygulama 3000/0 hata
       -> bitis 2026-12-20 20:54:46  [mod=live lang=tr country=tr]
-  2026-12-20 14:58:52  bitti   kelime 194/0 hata  uygulama 2996/4 hata
-      -> bitis 2026-12-20 17:23:32  [mod=live lang=tr country=tr]

@@ -2,24 +2,24 @@
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
 Uygulama (apps)       : 8595
-Enstantane (snapshots): 511376
+Enstantane (snapshots): 513878
 Siralama (rankings)   : 387717
 Takip edilen kelime   : 194 (keywords.txt: 194)
 Siralama gun araligi  : 2026-09-04 .. 2026-12-22  (103 gun)
 Enstantane gun arligi : 2026-09-04 .. 2026-12-22  (100 gun)
-DB boyutu             : 247.2 MB
-Olu kayit (atlanan)   : 98
+DB boyutu             : 247.8 MB
+Olu kayit (atlanan)   : 101
     2026-12-22  com.fc.tangle.rope.knot.solve  (Rope Unravel!)
     2026-12-22  com.harcakazan.demo  (Harca Kazan)
+    2026-12-22  com.otorapor.OtoraporProject  (Otorapor)
+    2026-12-22  com.rasitkiziltas.ehliyet  (Ehliyet 2026: Sınav Soruları)
+    2026-12-22  company.thebrowser.arc  (Arc Search – Find it, Faster)
     2026-12-20  com.axa.axasagligim.tr  (AXAFit)
     2026-12-20  com.b2bstore.androidsourcecode.lastikburadab2b  (Lastik Burada B4B)
     2026-12-20  com.calculatorlock.calculatorvault.photovault  (Calculator Lock - Hide Photos)
     2026-12-20  com.watertracker.app  (Su Takibi ve Su Hatırlatıcısı)
     2026-12-19  app.sentryrf  (Casus Dedektörü: AirTag Bul)
-    2026-12-19  com.namazvakitleri.kurankible  (Namaz Vakitleri PRO;KuranKıble)
-    2026-12-19  com.ofisx.veresiye  (İşim Var: Servis ve Sipariş)
-    2026-12-19  com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter  (Rainbow Six Mobile)
-    ... +88 tane daha
+    ... +91 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
   2026-12-22    5359 satir  194 kelime
@@ -31,6 +31,8 @@ Gun basina siralama satiri (son 7 gun):
   2026-12-16    5461 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-22 20:30:34  bitti   kelime 194/0 hata  uygulama 2502/3 hata
+      -> bitis 2026-12-22 22:41:26  [mod=live lang=tr country=tr]
   2026-12-22 16:51:43  bitti   kelime 194/0 hata  uygulama 2997/3 hata
       -> bitis 2026-12-22 19:00:05  [mod=live lang=tr country=tr]
   2026-12-22 01:01:58  bitti   kelime 194/0 hata  uygulama 2995/5 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-22 00:57:30  [mod=live lang=tr country=tr]
   2026-12-21 17:56:16  bitti   kelime 194/0 hata  uygulama 2999/1 hata
       -> bitis 2026-12-21 20:46:56  [mod=live lang=tr country=tr]
-  2026-12-20 21:16:58  bitti   kelime 194/0 hata  uygulama 2427/0 hata
-      -> bitis 2026-12-20 22:58:57  [mod=live lang=tr country=tr]

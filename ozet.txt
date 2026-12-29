@@ -2,12 +2,12 @@
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
 Uygulama (apps)       : 8930
-Enstantane (snapshots): 569119
+Enstantane (snapshots): 571948
 Siralama (rankings)   : 426053
 Takip edilen kelime   : 194 (keywords.txt: 194)
 Siralama gun araligi  : 2026-09-04 .. 2026-12-29  (110 gun)
 Enstantane gun arligi : 2026-09-04 .. 2026-12-29  (107 gun)
-DB boyutu             : 272.1 MB
+DB boyutu             : 272.8 MB
 Olu kayit (atlanan)   : 108
     2026-12-29  com.baris.substracker  (Abonelik Takibi)
     2026-12-29  com.binaryscript.gamescreenrecorderpro  (Oyun Ekran Kaydedici Pro)
@@ -31,6 +31,8 @@ Gun basina siralama satiri (son 7 gun):
   2026-12-23    5521 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-29 20:55:39  bitti   kelime 194/0 hata  uygulama 2829/1 hata
+      -> bitis 2026-12-29 23:10:57  [mod=live lang=tr country=tr]
   2026-12-29 17:54:02  bitti   kelime 194/0 hata  uygulama 2998/2 hata
       -> bitis 2026-12-29 20:19:48  [mod=live lang=tr country=tr]
   2026-12-29 02:47:29  bitti   kelime 194/0 hata  uygulama 2994/6 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-29 01:50:40  [mod=live lang=tr country=tr]
   2026-12-28 19:20:55  bitti   kelime 194/0 hata  uygulama 2993/7 hata
       -> bitis 2026-12-28 22:00:15  [mod=live lang=tr country=tr]
-  2026-12-27 22:02:47  bitti   kelime 194/0 hata  uygulama 2741/2 hata
-      -> bitis 2026-12-28 00:09:36  [mod=live lang=tr country=tr]

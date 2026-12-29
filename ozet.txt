@@ -1,14 +1,17 @@
 ==============================================================
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
-Uygulama (apps)       : 8930
-Enstantane (snapshots): 571948
-Siralama (rankings)   : 426053
+Uygulama (apps)       : 8965
+Enstantane (snapshots): 574945
+Siralama (rankings)   : 431419
 Takip edilen kelime   : 194 (keywords.txt: 194)
-Siralama gun araligi  : 2026-09-04 .. 2026-12-29  (110 gun)
-Enstantane gun arligi : 2026-09-04 .. 2026-12-29  (107 gun)
-DB boyutu             : 272.8 MB
-Olu kayit (atlanan)   : 108
+Siralama gun araligi  : 2026-09-04 .. 2026-12-30  (111 gun)
+Enstantane gun arligi : 2026-09-04 .. 2026-12-30  (108 gun)
+DB boyutu             : 274.9 MB
+Olu kayit (atlanan)   : 109
+    2026-12-30  basis.org.bd  (BASIS)
+    2026-12-30  com.agezgin.zikirmatik  (Zikirmatik - Zikir & Namaz)
+    2026-12-30  com.neopik.zikirmatik  (Zikirmatik Pro Sayaç)
     2026-12-29  com.baris.substracker  (Abonelik Takibi)
     2026-12-29  com.binaryscript.gamescreenrecorderpro  (Oyun Ekran Kaydedici Pro)
     2026-12-29  com.binaryscript.offlinecashbook  (Çevrimdışı Kasa Defteri)
@@ -16,21 +19,20 @@ Olu kayit (atlanan)   : 108
     2026-12-29  com.perfinote.app  (PerFiNote: Borsa Portföy Takip)
     2026-12-29  com.simpletasbih  (Misbah: Namaz & Kuran)
     2026-12-28  com.basic.kfdt.app  (Basic Loan Calc)
-    2026-12-28  com.binaryscript.simpleinvoiceapp  (Simple Invoice - Fatura)
-    2026-12-28  com.bistscan.app  (BistScaN - Hisse Tarama)
-    2026-12-28  com.dumanemre.zikirmatik  (Zikirmatik)
-    ... +98 tane daha
+    ... +99 tane daha
 --------------------------------------------------------------
 Gun basina siralama satiri (son 7 gun):
+  2026-12-30    5366 satir  194 kelime
   2026-12-29    5510 satir  194 kelime
   2026-12-28    5423 satir  194 kelime
   2026-12-27    5417 satir  194 kelime
   2026-12-26    5488 satir  194 kelime
   2026-12-25    5468 satir  194 kelime
   2026-12-24    5509 satir  194 kelime
-  2026-12-23    5521 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-30 00:10:08  bitti   kelime 194/0 hata  uygulama 2997/3 hata
+      -> bitis 2026-12-30 02:38:33  [mod=live lang=tr country=tr]
   2026-12-29 20:55:39  bitti   kelime 194/0 hata  uygulama 2829/1 hata
       -> bitis 2026-12-29 23:10:57  [mod=live lang=tr country=tr]
   2026-12-29 17:54:02  bitti   kelime 194/0 hata  uygulama 2998/2 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-29 05:03:33  [mod=live lang=tr country=tr]
   2026-12-28 23:46:25  bitti   kelime 194/0 hata  uygulama 2998/2 hata
       -> bitis 2026-12-29 01:50:40  [mod=live lang=tr country=tr]
-  2026-12-28 19:20:55  bitti   kelime 194/0 hata  uygulama 2993/7 hata
-      -> bitis 2026-12-28 22:00:15  [mod=live lang=tr country=tr]

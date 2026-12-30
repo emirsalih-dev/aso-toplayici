@@ -2,12 +2,12 @@
 ASO ARSIV OZETI   /home/runner/work/aso-toplayici/aso-toplayici/data.db
 ==============================================================
 Uygulama (apps)       : 8965
-Enstantane (snapshots): 574945
+Enstantane (snapshots): 577945
 Siralama (rankings)   : 431419
 Takip edilen kelime   : 194 (keywords.txt: 194)
 Siralama gun araligi  : 2026-09-04 .. 2026-12-30  (111 gun)
 Enstantane gun arligi : 2026-09-04 .. 2026-12-30  (108 gun)
-DB boyutu             : 274.9 MB
+DB boyutu             : 275.6 MB
 Olu kayit (atlanan)   : 109
     2026-12-30  basis.org.bd  (BASIS)
     2026-12-30  com.agezgin.zikirmatik  (Zikirmatik - Zikir & Namaz)
@@ -31,6 +31,8 @@ Gun basina siralama satiri (son 7 gun):
   2026-12-24    5509 satir  194 kelime
 --------------------------------------------------------------
 Son 5 calisma:
+  2026-12-30 17:05:00  bitti   kelime 194/0 hata  uygulama 3000/0 hata
+      -> bitis 2026-12-30 19:10:07  [mod=live lang=tr country=tr]
   2026-12-30 00:10:08  bitti   kelime 194/0 hata  uygulama 2997/3 hata
       -> bitis 2026-12-30 02:38:33  [mod=live lang=tr country=tr]
   2026-12-29 20:55:39  bitti   kelime 194/0 hata  uygulama 2829/1 hata
@@ -39,5 +41,3 @@ Son 5 calisma:
       -> bitis 2026-12-29 20:19:48  [mod=live lang=tr country=tr]
   2026-12-29 02:47:29  bitti   kelime 194/0 hata  uygulama 2994/6 hata
       -> bitis 2026-12-29 05:03:33  [mod=live lang=tr country=tr]
-  2026-12-28 23:46:25  bitti   kelime 194/0 hata  uygulama 2998/2 hata
-      -> bitis 2026-12-29 01:50:40  [mod=live lang=tr country=tr]

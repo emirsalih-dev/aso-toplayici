@@ -2,3 +2,5 @@ com.eesydev.zikirmatik3dtesbih
 com.eesydev.sajda
 com.eesydev.fis_takip
 com.eesydev.cigkofte
+com.eesydev.ahsapustasi
+com.eesydev.haircutempire
